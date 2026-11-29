@@ -1,6 +1,6 @@
 # Chriz Easy IWD
 
-A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**150 default components across 37 install runs and 36 mods**, with **18 recruitable companions** in app `v0.1.18` / collection `0.1.24`).
+A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**151 default components across 37 install runs and 36 mods**, with **18 recruitable companions** in app `v0.1.19` / collection `0.1.26`).
 
 - **Player Guide & Downloads:** **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules#iwd](https://bg.chrizfader.org/rules#iwd)**
@@ -32,9 +32,9 @@ Chriz Easy IWD copies your own clean **Icewind Dale: Enhanced Edition** into a n
 
 ### Gameplay Highlights & App Features
 
-- **Smarter fights & campaign overhaul:** **Sword Coast Stratagems** improves enemy tactics, potion use, elementals, and spells (adding 9 arcane and 6 divine spells). **Chriz IWD Encounters** (`v0.3.4`) fixes missed casters, prepares priests on sight (Core+), overhauls Chapters 2–6 (trimmed filler, stretched Kresselack waves, repaired Terikan/Tarnsen/Ginafae scripts & quest kill counters, Severed Hand/Giant/Wyrm upgrades, six elite squads, six apex encounters, calibrated elite stats & undroppable squad gear, 0% Bombardier Beetles), and upgrades twelve bosses (from the Kuldahar orog raid to **Belhifet**, keeping his original `BELHIFET` appearance). All creatures have maximum HP, and spells from high-level casters are harder to save against.
+- **Smarter fights & campaign overhaul:** **Sword Coast Stratagems** improves enemy tactics, potion use, elementals, and spells (adding 9 arcane and 6 divine spells). **Chriz IWD Encounters** (`v0.3.5`) fixes missed casters, prepares priests on sight (Core+), overhauls Chapters 2–6 (trimmed filler, stretched Kresselack waves, repaired Terikan/Tarnsen/Ginafae scripts & quest kill counters, calibrated Chapter 2 Yxunomei overhaul replacing infinite PFMW/Stoneskin/Animate Dead loops, Severed Hand/Giant/Wyrm upgrades, six elite squads, six apex encounters, calibrated elite stats & undroppable squad gear, 0% Bombardier Beetles), and upgrades twelve bosses (from the Kuldahar orog raid to **Belhifet**, keeping his original `BELHIFET` appearance). All creatures have maximum HP, and spells from high-level casters are harder to save against.
 - **18 companions, party AI & dialogue:** NPCs by The Artisan, Arvendor, and Lava with **Crossmod Banter Pack** (crash-guarded to living partners in the same area; Arszyk's Wonderful Decay is a beta for new installs). **Chriz IWD Party Dialog** lets living party members in the area speak for class, kit, and race checks in world/quest dialogue. **Chriz IWD Party AI** (`v0.1.0`, on by default) restores BG-style Advanced AI and fixes player scripts so idle AI actions never interrupt manual commands or Shamanic Dance.
-- **Characters, spells & Round Clock:** **Round Clock** tracks travel, rest, and time jumps toward cooldowns and Contingency checks and enables Stealth clicks while paused. Un-nerfed progressions, max HP per level, true grandmastery, open kit races, dual/multi backstabs, Klatu armor thieving, reader-level scrolls, no XP cap, innate sequencers, BG-style Insect Plague/Dispel/Minor Spell Deflection rules, wider wizard scroll availability, RAW spell-scroll scribing and **Fast Traps** (~1 s interval) via **Chriz BG Modpack** (`v0.2.0-alpha.23`, components `470` and `690`), and unidentified potions.
+- **Characters, spells & Round Clock:** **Round Clock** tracks travel, rest, and time jumps toward cooldowns and Contingency checks and enables Stealth clicks while paused. Un-nerfed progressions, max HP per level, true grandmastery, open kit races, dual/multi backstabs, Klatu armor thieving, reader-level scrolls, no XP cap, innate sequencers, BG-style Insect Plague/Dispel/Minor Spell Deflection rules, wider wizard scroll availability, RAW spell-scroll scribing, **Fast Traps** (~1 s interval), and **Merchant Vigilance, Store Stealing & Fence Economy** via **Chriz BG Modpack** (`v0.2.0-alpha.24`, components `470`, `690`, and `701`), and unidentified potions.
 - **Quality of life & visuals:** **Bubb's Spell Menu Extended**, **BuffBot** (`F11`), **Chriz Overhead Text** (keeps spoken lines stacked above Tab nameplates and HP Over Head), **EEex** (Left-Shift spell overview, grey empty containers, cooldown timers, UI scaling), **Icewind Dale Graphical Overhaul**, **Hidden Gameplay Options**, bottomless bags/unlimited stacks, 15-minute rotating autosaves, and dialogue pause.
 - **Optional in Customize:** **Lefreut's Enhanced UI** or **Infinity UI++**; 8 **Lava** quest mods (incl. *Will of the Wisps*); **Heart of Winter & Trials of the Luremaster** expansion overhaul (`500`); **Marketh's Ring** (off by default due to a quest vanish risk); extra Tweaks/SCS/Banter/HGO picks; and **EEex Remote Console**.
 - **Multiplayer & built-in updater:** **Chriz Multiplayer Fix** (`v0.1.0`) stops random lobby-exit crashes and adds a **Copy** button on the Load screen for SP/MP saves.
@@ -79,9 +79,9 @@ Mod credit belongs to the original authors. Chriz Easy IWD does not supply the g
 | Icewind Dale Crossmod Banter Pack | The Artisan, Arvendor, Kulyok, Lava | 5 | yes |
 | The Tweaks Anthology | Gibberlings3 (CamDawg et al.) | 18 + fixes (7649ced) | yes |
 | Sword Coast Stratagems | DavidW | 35.21 | yes |
-| Chriz IWD Encounters | ChrizFader | 0.3.4 | yes |
+| Chriz IWD Encounters | ChrizFader | 0.3.5 | yes |
 | Chriz Multiplayer Fix | ChrizFader | 0.1.0 | yes |
-| Chriz BG Modpack | ChrizFader | 0.2.0-alpha.23 | yes |
+| Chriz BG Modpack | ChrizFader | 0.2.0-alpha.24 | yes |
 | Hidden Gameplay Options | argent77 | 5.2 | yes |
 | Klatu Tweaks and Fixes | Klatu (The Gate Project) | 1.7.4 | yes |
 | BuffBot | ChrizFader | 1.16.2 | yes |
