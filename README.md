@@ -1,6 +1,6 @@
 # Chriz Easy IWD
 
-A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**153 default components across 37 install runs and 36 mods**, with **18 recruitable companions** in app `v0.1.23` / collection `0.1.30`).
+A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**154 default components across 37 install runs and 36 mods**, with **18 recruitable companions** in app `v0.1.24` / collection `0.1.31`).
 
 - **Player Guide & Downloads:** **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules#iwd](https://bg.chrizfader.org/rules#iwd)**
@@ -81,7 +81,7 @@ Mod credit belongs to the original authors. Chriz Easy IWD does not supply the g
 | Sword Coast Stratagems | DavidW | 35.21 | yes |
 | Chriz IWD Encounters | ChrizFader | 0.3.6 | yes |
 | Chriz Multiplayer Fix | ChrizFader | 0.1.0 | yes |
-| Chriz BG Modpack | ChrizFader | 0.2.0-alpha.26 | yes |
+| Chriz BG Modpack | ChrizFader | 0.2.0-alpha.27 | yes |
 | Hidden Gameplay Options | argent77 | 5.2 | yes |
 | Klatu Tweaks and Fixes | Klatu (The Gate Project) | 1.7.4 | yes |
 | BuffBot | ChrizFader | 1.16.2 | yes |
