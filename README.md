@@ -1,6 +1,6 @@
 # Chriz Easy IWD
 
-A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**155 default components across 37 install runs and 36 mods**, with **18 recruitable companions** in app `v0.1.25` / collection `0.1.32`).
+A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**156 default components across 38 install runs and 37 mods**, with **18 recruitable companions** in app `v0.1.26` / collection `0.1.33`).
 
 - **Player Guide & Downloads:** **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules#iwd](https://bg.chrizfader.org/rules#iwd)**
@@ -37,7 +37,7 @@ Chriz Easy IWD copies your own clean **Icewind Dale: Enhanced Edition** into a n
 - **Characters, spells & Round Clock:** **Round Clock** tracks travel, rest, and time jumps toward cooldowns and Contingency checks and enables Stealth clicks while paused. Un-nerfed progressions, max HP per level, true grandmastery, **Classic Grouped Weapon Proficiencies** (`Chriz BG Modpack 702` — 9 classic weapon groups: Large Swords, Curved Blades, Small Swords, Blunt Weapons, Spiked Weapons, Axes, Polearms, Bows, Missile Weapons; 4 fighting styles unchanged), open kit races, dual/multi backstabs, Klatu armor thieving, reader-level scrolls, no XP cap, innate sequencers, BG-style Insect Plague/Dispel/Minor Spell Deflection rules (with all **Fire Shield, Frost Shield, Salamander, shapeshifted Salamander, and Elemental Transformation** auras blocking and dispersing *Summon Insects*, *Insect Plague*, and *Creeping Doom* via **BG Rebalance** `v0.8.14` component `303`), wider wizard scroll availability, RAW spell-scroll scribing, **Fast Traps** (~1 s interval), and **Merchant Vigilance, Store Stealing & Fence Economy** via **Chriz BG Modpack** (`v0.2.0-alpha.26`, components `470`, `690`, `701`, and `702`), and unidentified potions.
 - **Quality of life & visuals:** **Bubb's Spell Menu Extended**, **BuffBot** (`F11`), **Chriz Overhead Text** (keeps spoken lines stacked above Tab nameplates and HP Over Head), **EEex** (Left-Shift spell overview, grey empty containers, cooldown timers, UI scaling), **Icewind Dale Graphical Overhaul**, **Hidden Gameplay Options**, bottomless bags/unlimited stacks, 15-minute rotating autosaves, and dialogue pause.
 - **Optional in Customize:** **Lefreut's Enhanced UI** or **Infinity UI++**; 8 **Lava** quest mods (incl. *Will of the Wisps*); **Heart of Winter & Trials of the Luremaster** expansion overhaul (`500`); **Marketh's Ring** (off by default due to a quest vanish risk); extra Tweaks/SCS/Banter/HGO picks; and **EEex Remote Console**.
-- **Multiplayer & built-in updater:** **Chriz Multiplayer Fix** (`v0.1.0`) stops random lobby-exit crashes and adds a **Copy** button on the Load screen for SP/MP saves.
+- **Multiplayer, Object Pool & built-in updater:** **Chriz Multiplayer Fix** (`v0.1.0`) stops random lobby-exit crashes and adds a **Copy** button on the Load screen for SP/MP saves. **Chriz Object Pool** (`v0.1.0`) eliminates the 32,768-object session crash in long runs (and installs onto existing `0.1.1`–`0.1.25` games via one-click **Updates → Hotpatch**).
 - **Built-in updater & safe recovery:** Separate copy on NTFS/exFAT/FAT32; exact SHA-256 verification and guided prompts on changed downloads or failed steps; **Pause & resume** via **My installs**; **Updates → Hotpatch** (save-compatible campaign fixes & banter guard), **Updates → BuffBot** (with backup and **Undo**), **Update Chriz Easy IWD app**, optional **Manual mods**, and optional **BG Radar Overlay**.
 
 ---
@@ -49,7 +49,7 @@ Chriz Easy IWD copies your own clean **Icewind Dale: Enhanced Edition** into a n
 Mod credit belongs to the original authors. Chriz Easy IWD does not supply the game or redistribute mod archives.
 
 <details>
-<summary><strong>Full Mod List & Credits (36 recommended + 11 optional mods)</strong></summary>
+<summary><strong>Full Mod List & Credits (37 recommended + 11 optional mods)</strong></summary>
 
 | Mod | Author | Version | Recommended setup |
 | --- | --- | --- | --- |
@@ -81,6 +81,7 @@ Mod credit belongs to the original authors. Chriz Easy IWD does not supply the g
 | Sword Coast Stratagems | DavidW | 35.21 | yes |
 | Chriz IWD Encounters | ChrizFader | 0.3.6 | yes |
 | Chriz Multiplayer Fix | ChrizFader | 0.1.0 | yes |
+| Chriz Object Pool | ChrizFader | 0.1.0 | yes |
 | Chriz BG Modpack | ChrizFader | 0.2.0-alpha.28 | yes |
 | Hidden Gameplay Options | argent77 | 5.2 | yes |
 | Klatu Tweaks and Fixes | Klatu (The Gate Project) | 1.7.4 | yes |
