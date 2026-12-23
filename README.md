@@ -1,6 +1,6 @@
 # Chriz Easy IWD
 
-A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**159 default components across 38 install runs and 37 mods**, with **18 recruitable companions** in app `v0.1.39` / collection `0.1.46`).
+A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**160 default components across 39 install runs and 38 mods**, with **18 recruitable companions** in app `v0.1.40` / collection `0.1.48`).
 
 - **Player Guide & Downloads:** **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules#iwd](https://bg.chrizfader.org/rules#iwd)**
@@ -49,7 +49,7 @@ Chriz Easy IWD copies your own clean **Icewind Dale: Enhanced Edition** into a n
 Mod credit belongs to the original authors. Chriz Easy IWD does not supply the game or redistribute mod archives.
 
 <details>
-<summary><strong>Full Mod List & Credits (37 recommended + 11 optional mods)</strong></summary>
+<summary><strong>Full Mod List & Credits (38 recommended + 11 optional mods)</strong></summary>
 
 | Mod | Author | Version | Recommended setup |
 | --- | --- | --- | --- |
@@ -82,6 +82,7 @@ Mod credit belongs to the original authors. Chriz Easy IWD does not supply the g
 | Chriz IWD Encounters | ChrizFader | 0.3.7 | yes |
 | Chriz Multiplayer Fix | ChrizFader | 0.1.0 | yes |
 | Chriz Object Pool | ChrizFader | 0.1.0 | yes |
+| Chriz Summon Formations | ChrizFader | 0.1.0 | yes |
 | Chriz BG Modpack | ChrizFader | 0.2.0-alpha.36 | yes |
 | Hidden Gameplay Options | argent77 | 5.2 | yes |
 | Klatu Tweaks and Fixes | Klatu (The Gate Project) | 1.7.4 | yes |
@@ -89,7 +90,7 @@ Mod credit belongs to the original authors. Chriz Easy IWD does not supply the g
 | Chriz Overhead Text | ChrizFader | 0.1.0 | yes |
 | Chriz IWD Party Dialog | ChrizFader | 0.1.0 | yes |
 | Chriz IWD Party AI | ChrizFader | 0.1.0 | yes |
-| BG Rebalance | ChrizFader | 0.8.18 | yes |
+| BG Rebalance | ChrizFader | 0.8.19 | yes |
 | Lefreut's Enhanced UI for IWD:EE | lefreut; IWD:EE port by r-e-d | 2.0 | optional |
 | Infinity UI++ | Pecca | 1.31 | optional |
 | Will of the Wisps | Lava | 3.6 | optional |
