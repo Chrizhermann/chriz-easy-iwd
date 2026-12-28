@@ -1,6 +1,6 @@
 # Chriz Easy IWD
 
-A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**160 default components across 39 install runs and 38 mods**, with **18 recruitable companions** in app `v0.1.41` / collection `0.1.49`).
+A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**160 default components across 39 install runs and 38 mods**, with **18 recruitable companions** in app `v0.1.42` / collection `0.1.50`).
 
 - **Player Guide & Downloads:** **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules#iwd](https://bg.chrizfader.org/rules#iwd)**
@@ -83,14 +83,14 @@ Mod credit belongs to the original authors. Chriz Easy IWD does not supply the g
 | Chriz Multiplayer Fix | ChrizFader | 0.1.0 | yes |
 | Chriz Object Pool | ChrizFader | 0.1.0 | yes |
 | Chriz Summon Formations | ChrizFader | 0.1.0 | yes |
-| Chriz BG Modpack | ChrizFader | 0.2.0-alpha.37 | yes |
+| Chriz BG Modpack | ChrizFader | 0.2.0-alpha.38 | yes |
 | Hidden Gameplay Options | argent77 | 5.2 | yes |
 | Klatu Tweaks and Fixes | Klatu (The Gate Project) | 1.7.4 | yes |
 | BuffBot | ChrizFader | 1.18.0 | yes |
 | Chriz Overhead Text | ChrizFader | 0.1.0 | yes |
 | Chriz IWD Party Dialog | ChrizFader | 0.2.0 | yes |
 | Chriz IWD Party AI | ChrizFader | 0.1.0 | yes |
-| BG Rebalance | ChrizFader | 0.8.20 | yes |
+| BG Rebalance | ChrizFader | 0.8.21 | yes |
 | Lefreut's Enhanced UI for IWD:EE | lefreut; IWD:EE port by r-e-d | 2.0 | optional |
 | Infinity UI++ | Pecca | 1.31 | optional |
 | Will of the Wisps | Lava | 3.6 | optional |
