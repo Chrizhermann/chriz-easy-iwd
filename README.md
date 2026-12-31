@@ -1,6 +1,6 @@
 # Chriz Easy IWD
 
-A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**160 default components across 39 install runs and 38 mods**, with **18 recruitable companions** in app `v0.1.48` / collection `0.1.54`).
+A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**160 default components across 39 install runs and 38 mods**, with **18 recruitable companions** in app `v0.1.49` / collection `0.1.54`).
 
 - **Player Guide & Downloads:** **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules#iwd](https://bg.chrizfader.org/rules#iwd)**
@@ -29,6 +29,11 @@ Chriz Easy IWD copies your own clean **Icewind Dale: Enhanced Edition** into a n
 3. **Recommended or Customize:** Keep the recommended setup, or choose **Customize** to pick an interface, add quests, or review optional components (manual-mod pauses are for experienced modders).
 4. **Click Install Chriz Easy IWD:** Keep the computer awake. Need a break? Choose **Pause after current mod** and resume later from **My installs**.
 5. **Click Play Chriz Easy IWD:** The modded copy uses its own isolated profile in Documents so its saves stay separate from your original game.
+
+### Installation help
+
+- For **external drives**, open **My installs** and choose **Delete / remove installation…**. For a disconnected drive, **Remove from list** keeps your files and saves. To delete the installation folder, reconnect the drive first and check the path before confirming.
+- Save **diagnostics** as a ZIP in Downloads or another writable folder outside the campaign. Review the contents before sharing.
 
 ### Gameplay Highlights & App Features
 
@@ -83,7 +88,7 @@ Mod credit belongs to the original authors. Chriz Easy IWD does not supply the g
 | Chriz Multiplayer Fix | ChrizFader | 0.1.0 | yes |
 | Chriz Object Pool | ChrizFader | 0.1.0 | yes |
 | Chriz Summon Formations | ChrizFader | 0.1.0 | yes |
-| Chriz BG Modpack | ChrizFader | 0.2.0-alpha.39 | yes |
+| Chriz BG Modpack | ChrizFader | 0.2.0-alpha.40 | yes |
 | Hidden Gameplay Options | argent77 | 5.2 | yes |
 | Klatu Tweaks and Fixes | Klatu (The Gate Project) | 1.7.4 | yes |
 | BuffBot | ChrizFader | 1.19.0 | yes |
@@ -112,7 +117,7 @@ The BG Radar Overlay is by tapahob. Fonts and other third-party notices ship wit
 - **Early release:** Not every combination of optional choices in **Customize** has been playtested.
 - **Game source:** Only the English Steam version of IWD:EE `2.7.3.0` is tested; other copies install as **Less tested**.
 - **Windows unknown-publisher prompt:** The setup carries a verified Tauri/Minisign updater signature but no Windows Authenticode signature. Download only from **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)** or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-iwd/releases)** and compare the published SHA-256 checksum (`SHA256SUMS`).
-- **Installer checksum** for `Chriz.Easy.IWD_0.1.48_x64-setup.exe` (7,365,382 bytes) is `690e6de34944dfec8ee77ebecbed9886ab3105dbfb9a4f26a83e6b18d1c65aaa`.
+- **Installer checksum** for `Chriz.Easy.IWD_0.1.49_x64-setup.exe` (7,376,709 bytes) is `a13b50da2149efe30257b3b537f4af7a60ad80f7548d3d856747ac6e4fb3f7dc`.
 - **Upstream mods:** Mods install as their authors released them.
 
 ### Help & Links
