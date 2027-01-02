@@ -1,6 +1,6 @@
 # Chriz Easy IWD
 
-A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**160 default components across 39 install runs and 38 mods**, with **18 recruitable companions** in app `v0.1.52` / collection `0.1.57`).
+A one-click Windows installer and launcher for ChrizFader's curated **Icewind Dale: Enhanced Edition** setup (**160 default components across 39 install runs and 38 mods**, with **18 recruitable companions** in app `v0.1.53` / collection `0.1.58`).
 
 - **Player Guide & Downloads:** **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)**
 - **Rules & Balance Changes:** **[bg.chrizfader.org/rules#iwd](https://bg.chrizfader.org/rules#iwd)**
@@ -117,7 +117,7 @@ The BG Radar Overlay is by tapahob. Fonts and other third-party notices ship wit
 - **Early release:** Not every combination of optional choices in **Customize** has been playtested.
 - **Game source:** Only the English Steam version of IWD:EE `2.7.3.0` is tested; other copies install as **Less tested**.
 - **Windows unknown-publisher prompt:** The setup carries a verified Tauri/Minisign updater signature but no Windows Authenticode signature. Download only from **[bg.chrizfader.org/iwd](https://bg.chrizfader.org/iwd)** or this repository's **[Releases](https://github.com/Chrizhermann/chriz-easy-iwd/releases)** and compare the published SHA-256 checksum (`SHA256SUMS`).
-- **Installer checksum** for `Chriz.Easy.IWD_0.1.52_x64-setup.exe` (7,359,518 bytes) is `3f35088392eaa97194e6e078909682ce41cd4e15d3a71b662ed9b98c04e245bd`.
+- **Installer checksum** for `Chriz.Easy.IWD_0.1.53_x64-setup.exe` (7,369,629 bytes) is `426f54c48a119e99a0e7b3ee0d98b1bbbb77a8f54b1130438298370e993efbb2`.
 - **Upstream mods:** Mods install as their authors released them.
 
 ### Help & Links
